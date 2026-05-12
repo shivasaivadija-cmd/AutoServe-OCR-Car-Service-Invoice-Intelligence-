@@ -1,0 +1,4 @@
+- [x] Update UI typography (fonts/weights) in frontend/index.html
+- [x] Adjust background + surface + border color variables for better readability
+- [x] Improve component contrast (buttons/cards/table header/hover)
+- [x] Verify print CSS still looks correct

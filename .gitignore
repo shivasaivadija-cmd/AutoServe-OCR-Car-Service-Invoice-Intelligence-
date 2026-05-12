@@ -1,5 +1,12 @@
 # Sync .project/sourceTexts/ folder (source text files)
 
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
 # Don't sync user-specific SQLite databases
 .project/*.sqlite
 
@@ -50,3 +57,4 @@ copilot-messages.log
 # System files
 .DS_Store
 .project/attachments/files/**
+

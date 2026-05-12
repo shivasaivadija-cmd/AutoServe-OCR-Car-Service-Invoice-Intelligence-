@@ -1,0 +1,23 @@
+{
+  "customer_name": "",
+  "vehicle_number": "",
+  "vehicle_model": "",
+  "service_date": "",
+  "next_service_date": "",
+  "km_on_service": "",
+  "service_center_name": "",
+  "invoice_number": "",
+  "contact_number": "",
+  "address": "",
+  "service_items": [],
+  "subtotal": "",
+  "tax_amount": "",
+  "discount_amount": "",
+  "grand_total": "",
+  "payment_mode": "",
+  "technician_name": "",
+  "raw_text": "",
+  "confidence": 0.0,
+  "engine_used": "PaddleOCR",
+  "processing_time": 1.64
+}
